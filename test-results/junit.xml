@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites name="vitest tests" tests="36" failures="3" errors="0" time="0.54">
+    <testsuite name="src/math.test.js" timestamp="2026-05-16T17:37:10.077Z" hostname="DESKTOP-4H6256Q" tests="15" failures="3" errors="0" skipped="0" time="0.024">
+        <testcase classname="src/math.test.js" name="Funções Matemáticas &gt; multiply &gt; deve multiplicar dois números positivos corretamente" time="0.003">
+        </testcase>
+        <testcase classname="src/math.test.js" name="Funções Matemáticas &gt; multiply &gt; deve lidar com números negativos" time="0">
+        </testcase>
+        <testcase classname="src/math.test.js" name="Funções Matemáticas &gt; multiply &gt; deve retornar zero quando um dos números for zero" time="0.012">
+            <failure message="expected +0 to be 1 // Object.is equality" type="AssertionError">
+AssertionError: expected +0 to be 1 // Object.is equality
+
+- Expected
++ Received
+
+- 1
++ 0
+
+ ❯ src/math.test.js:17:30
+            </failure>
+        </testcase>
+        <testcase classname="src/math.test.js" name="Funções Matemáticas &gt; multiply &gt; deve lidar com números decimais" time="0">
+        </testcase>
+        <testcase classname="src/math.test.js" name="Funções Matemáticas &gt; power &gt; deve calcular potências corretamente" time="0">
+        </testcase>
+        <testcase classname="src/math.test.js" name="Funções Matemáticas &gt; power &gt; deve retornar 1 para qualquer número elevado a 0" time="0">
+        </testcase>
+        <testcase classname="src/math.test.js" name="Funções Matemáticas &gt; power &gt; deve lidar com expoentes negativos" time="0.001">
+        </testcase>
+        <testcase classname="src/math.test.js" name="Funções Matemáticas &gt; isEven &gt; deve identificar números pares corretamente" time="0">
+        </testcase>
+        <testcase classname="src/math.test.js" name="Funções Matemáticas &gt; isEven &gt; deve identificar números ímpares corretamente" time="0.001">
+            <failure message="expected false to be true // Object.is equality" type="AssertionError">
+AssertionError: expected false to be true // Object.is equality
+
+- Expected
++ Received
+
+- true
++ false
+
+ ❯ src/math.test.js:53:25
+            </failure>
+        </testcase>
+        <testcase classname="src/math.test.js" name="Funções Matemáticas &gt; factorial &gt; deve calcular fatorial corretamente" time="0">
+        </testcase>
+        <testcase classname="src/math.test.js" name="Funções Matemáticas &gt; factorial &gt; deve lançar erro para números negativos" time="0.001">
+        </testcase>
+        <testcase classname="src/math.test.js" name="Funções Matemáticas &gt; findMax &gt; deve encontrar o maior número em um array" time="0.001">
+            <failure message="expected 9 to be 5 // Object.is equality" type="AssertionError">
+AssertionError: expected 9 to be 5 // Object.is equality
+
+- Expected
++ Received
+
+- 5
++ 9
+
+ ❯ src/math.test.js:76:40
+            </failure>
+        </testcase>
+        <testcase classname="src/math.test.js" name="Funções Matemáticas &gt; findMax &gt; deve lidar com números negativos" time="0">
+        </testcase>
+        <testcase classname="src/math.test.js" name="Funções Matemáticas &gt; findMax &gt; deve lançar erro para array vazio" time="0.001">
+        </testcase>
+        <testcase classname="src/math.test.js" name="Funções Matemáticas &gt; findMax &gt; deve lançar erro para entrada inválida" time="0.001">
+        </testcase>
+    </testsuite>
+    <testsuite name="src/strings.test.js" timestamp="2026-05-16T17:37:10.088Z" hostname="DESKTOP-4H6256Q" tests="21" failures="0" errors="0" skipped="0" time="0.01">
+        <testcase classname="src/strings.test.js" name="Funções de Strings &gt; capitalize &gt; deve capitalizar a primeira letra de uma string" time="0.002">
+        </testcase>
+        <testcase classname="src/strings.test.js" name="Funções de Strings &gt; capitalize &gt; deve lidar com strings vazias" time="0.001">
+        </testcase>
+        <testcase classname="src/strings.test.js" name="Funções de Strings &gt; capitalize &gt; deve lidar com strings de um caractere" time="0">
+        </testcase>
+        <testcase classname="src/strings.test.js" name="Funções de Strings &gt; capitalize &gt; deve retornar entrada original para tipos não-string" time="0">
+        </testcase>
+        <testcase classname="src/strings.test.js" name="Funções de Strings &gt; reverseString &gt; deve inverter uma string corretamente" time="0">
+        </testcase>
+        <testcase classname="src/strings.test.js" name="Funções de Strings &gt; reverseString &gt; deve lidar com strings vazias" time="0">
+        </testcase>
+        <testcase classname="src/strings.test.js" name="Funções de Strings &gt; reverseString &gt; deve lidar com palíndromos" time="0.001">
+        </testcase>
+        <testcase classname="src/strings.test.js" name="Funções de Strings &gt; reverseString &gt; deve lançar erro para tipos não-string" time="0.001">
+        </testcase>
+        <testcase classname="src/strings.test.js" name="Funções de Strings &gt; isPalindrome &gt; deve identificar palíndromos simples" time="0">
+        </testcase>
+        <testcase classname="src/strings.test.js" name="Funções de Strings &gt; isPalindrome &gt; deve identificar não-palíndromos" time="0.001">
+        </testcase>
+        <testcase classname="src/strings.test.js" name="Funções de Strings &gt; isPalindrome &gt; deve ignorar maiúsculas e minúsculas" time="0">
+        </testcase>
+        <testcase classname="src/strings.test.js" name="Funções de Strings &gt; isPalindrome &gt; deve ignorar espaços e pontuação" time="0">
+        </testcase>
+        <testcase classname="src/strings.test.js" name="Funções de Strings &gt; isPalindrome &gt; deve retornar false para tipos não-string" time="0">
+        </testcase>
+        <testcase classname="src/strings.test.js" name="Funções de Strings &gt; countWords &gt; deve contar palavras corretamente" time="0.001">
+        </testcase>
+        <testcase classname="src/strings.test.js" name="Funções de Strings &gt; countWords &gt; deve lidar com espaços extras" time="0">
+        </testcase>
+        <testcase classname="src/strings.test.js" name="Funções de Strings &gt; countWords &gt; deve retornar 0 para strings vazias" time="0">
+        </testcase>
+        <testcase classname="src/strings.test.js" name="Funções de Strings &gt; countWords &gt; deve retornar 0 para tipos não-string" time="0">
+        </testcase>
+        <testcase classname="src/strings.test.js" name="Funções de Strings &gt; trimExtraSpaces &gt; deve remover espaços extras" time="0">
+        </testcase>
+        <testcase classname="src/strings.test.js" name="Funções de Strings &gt; trimExtraSpaces &gt; deve lidar com strings sem espaços extras" time="0.001">
+        </testcase>
+        <testcase classname="src/strings.test.js" name="Funções de Strings &gt; trimExtraSpaces &gt; deve lidar com strings vazias" time="0">
+        </testcase>
+        <testcase classname="src/strings.test.js" name="Funções de Strings &gt; trimExtraSpaces &gt; deve retornar entrada original para tipos não-string" time="0">
+        </testcase>
+    </testsuite>
+</testsuites>
